@@ -1,1 +1,1 @@
-Welcome to the cdm-typescript wiki!
+Welcome to the code with mosh - typescript wiki!
