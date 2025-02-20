@@ -11,7 +11,7 @@ null<br>
 undefined<br>
 object<br>
 </td>
-<td>
+<td valign="top">
 All of javascript + <br>
 any<br>
 unknown
