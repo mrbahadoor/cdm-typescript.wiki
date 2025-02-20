@@ -2,7 +2,7 @@ Built on top of JS
 Created by Microsoft to address the shortcomings of JS
 
 **Benefits:**<br/>
-1. Static typing. Example: `int number = 10`
+1. **Static typing**. Example: `int number = 10`
 
 **Statically typed languages:** (C++, C#, Java)<br/>
 `int number = 10;`<br>
